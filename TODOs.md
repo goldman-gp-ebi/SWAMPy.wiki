@@ -12,3 +12,5 @@
 
 - Cruddiness parameter should be able to be different for each genome, and a place for that information is in the tsv file containing the
 genome abundances. If there's a command-line value, use that for all the genomes, if there isn't then look in the genome abundances, otherwise use a default.  
+
+- For the loop of reads, each time it's on the outer loop (of genomes) keep track.
