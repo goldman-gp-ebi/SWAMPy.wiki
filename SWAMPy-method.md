@@ -63,10 +63,10 @@ There are 2 main components of high-frequency errors (recurrent and unique) and 
     - Position of the error within the genome is randomly sampled without replacement.
     - Insertion lengths are drawn from a uniform distribution. Deafult max insertion length is 14, as observed in the real data.
     - Deletion lengths are drawn from a geometric distribution. Default p values were estimated from real data.
-- Amplicons from step 3 is aligned to the Wuhan reference.
+- Amplicons from step 3 are aligned to the Wuhan reference.
 - Mutants of the amplicons are created using different combinations of errors that are on the same amplicon.
-- Read count of the mutants are determined with a binomial distribution, whose p is VAF of the error.
-- Amplicon dataframe is updated so that it now contains the PCR mutants and new read counts.
+- The read count of the mutants are determined with a binomial distribution, whose p is VAF of the error.
+- The amplicon dataframe is updated so that it now contains the PCR mutants and new read counts.
 
 ### 5. Grouping
 FASTA files of amplicons in the amplicon population that have the same number of read counts are merged.
