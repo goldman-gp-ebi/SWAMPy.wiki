@@ -55,6 +55,8 @@ where N_genome = int(NREADS * genome_proportion).
 - All of the above data is adjoined to the amplicon dataframe from step 2. 
 
 ### 4. High-Frequency error introduction
+There are 2 main components of high-frequency errors (recurrent and unique) and both have 3 types of errors (substitution, insertion and deletion). Recurrent errors can be seen across all source genomes in the mixture while unique errors are seen in only one of the genomes. PCR errors are expected to be more in line with unique errors while real data also shows some recurrent errors which might originate from RNA degradation.
+
 - A dataframe which contains error type, position, corresponding amplicon number, alternative allele, recurrence state, VAF and length information of each error is created.
     - Counts of each type of errors to be introduced are drawn from a Poisson distribution using (error rate x genome length) as the mean.
     - VAF of each error is drawn from a Dirichlet distribution. (alt,ref)=Dir(alpha1,alpha2). Default alpa values were estimated from real data.
