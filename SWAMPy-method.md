@@ -38,8 +38,8 @@ Note that for the Dirichlet distributions, it is expected that the sum of the hy
 
 ### 2. Create amplicon population
 
-- the set of primers are aligned with each genome, using bowtie2
-- the output sam file is parsed, and the matching positions and primer lengths, and primer names, are stored in a pandas dataframe. 
+- The set of primers are aligned with each genome, using bowtie2
+- The output sam file is parsed, and the matching positions and primer lengths, and primer names, are stored in a pandas dataframe. 
 - The above dataframe is separated out into two subframes, LEFT and RIGHT. These subframes are then joined based on amplicon number. 
 - At this stage, any primers that couldn't be aligned to the genome are dropped from the dataframe. 
 - The remaining amplicons have good matches for both their left and right primers - these are extracted from the genomes and stored in fasta files. 
@@ -59,7 +59,7 @@ There are 2 main components of high-frequency errors (recurrent and unique) and 
 
 - A dataframe which contains error type, position, corresponding amplicon number, alternative allele, recurrence state, VAF and length information of each error is created.
     - Counts of each type of errors to be introduced are drawn from a Poisson distribution using (error rate x genome length) as the mean.
-    - VAF of each error is drawn from a Dirichlet distribution. (alt,ref)=Dir(alpha1,alpha2). Default alpa values were estimated from real data.
+    - VAF of each error is drawn from a Dirichlet distribution. (alt,ref)=Dir(alpha1,alpha2). Default alpha values were estimated from real data.
     - Position of the error within the genome is randomly sampled without replacement.
     - Insertion lengths are drawn from a uniform distribution. Deafult max insertion length is 14, as observed in the real data.
     - Deletion lengths are drawn from a geometric distribution. Default p values were estimated from real data.
