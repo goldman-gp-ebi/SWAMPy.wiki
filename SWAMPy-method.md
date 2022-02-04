@@ -6,11 +6,11 @@
 
  **User-given**
 
- - genome_file - a multi-FASTA containing all of the genomes that will be present in the simulated mixture. 
- - genome_abundances - A tab-separated file containing relative abundances of the genomes in the mixture. Source genomes that are in the 
+ - **genome_file**: a multi-FASTA containing all of the genomes that will be present in the simulated mixture. 
+ - **genome_abundances**: A tab-separated file containing relative abundances of the genomes in the mixture. Source genomes that are in the 
  genomes_file but not in the genome_abundances file are ignored and will not be present in the simulated data. See CLI arguments, see 
  example/abundance.tsv.
- - folders for genomes, amplicons and indices - intermediate files are stored in these directories. --autoremove cleans them after 
+ - **folders for genomes, amplicons and indices**: intermediate files are stored in these directories. --autoremove cleans them after 
  execution.
     - genomes: individual FASTA files of the genomes in the genome_file multi FASTA.
     - amplicons: individual FASTA files of all amplicons of the source genomes.
@@ -18,23 +18,23 @@
 
 **User-chosen input files. Primer set-specific files. Already provided within SWAMPy**
 
-The corresponding set of input files are automatically defined with respect to the primer_set choice of the user.
+The corresponding set of input files are automatically defined with respect to the **--primer_set** choice of the user.
 
-- primers FASTQ - a FASTQ file containing all the primers used. See primer_sets/artic_v4_primers.fastq. The format of each read:
+- **primers FASTQ**: a FASTQ file containing all the primers used. See primer_sets/artic_v4_primers.fastq. The format of each read:
 
         @name_{amplicon number}_{LEFT|RIGHT}
         {primer sequence}
         +
         {dummy quality scores (ignored)} 
-- primer BED - a 6-column BED file of the primers, where positions are with respect to the Wuhan reference. The last 2 columns are ignored. Format:
+- **primer BED**: - a 6-column BED file of the primers, where positions are with respect to the Wuhan reference. The last 2 columns are ignored. Format:
 
         MN908947.3	start	end	nCoV-2019_1_LEFT	1	+
-- amplicon_distribution.tsv - a file containing a vector for the Dirchlet distribution governing the amplicon distribution of a primer set. See primer_sets/amplicon_distribution.csv. Format:
+- **amplicon_distribution.tsv**: a file containing a vector for the Dirchlet distribution governing the amplicon distribution of a primer set. See primer_sets/amplicon_distribution.csv. Format:
 
        amplicon_number \t hyperparameter
        
 Note that for the Dirichlet distributions, it is expected that the sum of the hyperparameter column is 1. 
-- other options (e.g. nreads) are command-line options
+- other options: (e.g. nreads) are command-line options
 
 ### 2. Create amplicon population
 
