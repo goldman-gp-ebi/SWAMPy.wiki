@@ -29,7 +29,7 @@ Default is MSv3
 
 - **quiet**: Supress verbose output for both the log file and the terminal stdout. 
 
-- **autoremove**: Delete temproray files under genomes folder, amplicon folder and indices folder after simulation is completed.
+- **autoremove**: Delete temporary files under genomes folder, amplicon folder and indices folder after simulation is completed.
 
 - **amplicon_distribution**: Can be one of 'custom', 'dirichlet_1' (the default), or 'dirichlet_2'. Only use dirichlet_1 at present. 
 
