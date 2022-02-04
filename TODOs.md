@@ -1,3 +1,5 @@
+- Create an example genomes.fasta from public sequences
+
 - Deal with alts - produce all combinations of alts and at a relatively lower proportion (1/2^n)
 
 - Tune bowtie2 so that amplicon dropout occurs in line with experiments
