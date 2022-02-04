@@ -37,17 +37,17 @@ Default is MSv3
 
 - **no_pcr_error**: Skip high-frequency PCR error introduction. Output will contain only sequencing errors.
 
-- **unique_insertion_rate**: Genome-wide unique high-frequency unique insertion error rate. See methods for the details about error types. Default is 0.00002. 
+- **unique_insertion_rate**: Genome-wide unique high-frequency unique insertion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.00002. 
 
-- **unique_deletion_rate**: Genome-wide unique high-frequency unique deletion error rate. See methods for details about error types. Default is 0.000115. 
+- **unique_deletion_rate**: Genome-wide unique high-frequency unique deletion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.000115. 
 
-- **unique_substitution_rate**: Genome-wide unique high-frequency unique substitution error rate. See methods for details about error types. Default is 0.002485. 
+- **unique_substitution_rate**: Genome-wide unique high-frequency unique substitution error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.002485. 
 
-- **recurrent_insertion_rate**: Genome-wide high-frequency recurrent insertion error rate. See methods for details about error types. Default is 0.00002.
+- **recurrent_insertion_rate**: Genome-wide high-frequency recurrent insertion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.00002.
 
-- **recurrent_deletion_rate**: Genome-wide high-frequency recurrent deletion error rate. See methods for details about error types. Default is 0.
+- **recurrent_deletion_rate**: Genome-wide high-frequency recurrent deletion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.
 
-- **recurrent_substitution_rate**: Genome-wide high-frequency recurrent substitution error rate. See methods for details about error types. Default is 0.003357.
+- **recurrent_substitution_rate**: Genome-wide high-frequency recurrent substitution error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.003357.
 
 - **max_insertion_length**: Maximum length of a high-frequency insertion. Default is 14 .
 
