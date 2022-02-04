@@ -58,6 +58,9 @@ genome_id   relative_genome_abundance
 
 - **r_subs_VAF_alpha**:Comma-seperated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of recurrent high-frequency errors. (The first value of the sample is for the alternative alelle). Default is equal to unique errors. 
 
+see the help page:
+`python simulate_metagenome.py --help`
+
 - **r_del_VAF_alpha**:Comma-seperated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of recurrent high-frequency errors. (The first value of the sample is for the alternative alelle). Default is equal to unique errors. 
 
 - **r_ins_VAF_alpha**:Comma-seperated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of recurrent high-frequency errors. (The first value of the sample is for the alternative alelle). Default is equal to unique errors .
