@@ -1,6 +1,6 @@
 - **genomes_file**: This is the multi-fasta file containing all of the genomes in the pool of genomes that might be sampled from. The fasta id strings (referred to as genome_id below) in this should not have any tabs in them, and ideally shouldn't have any special characters, though /, |, and spaces are ok.  It is fine for the file to contain additional genomes, not used in any given simulation (the genomes to be included are those appearing in the genome_abundances file, see below)
 
-- **genomes_folder, amplicons_folder, indices_folder**: 
+- **temp_folder*** Program creates subfolders genomes_folder, amplicons_folder and indices_folder here: 
 these are folders used to store temporary files (cleaned up before the program exits). WARNING: DO NOT STORE ANYTHING IMPORTANT IN THESE 
 FOLDERS!
 
