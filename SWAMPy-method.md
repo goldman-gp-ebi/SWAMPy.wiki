@@ -10,7 +10,7 @@
  - **genome_abundances**: A tab-separated file containing relative abundances of the genomes in the mixture. Source genomes that are in the 
  genomes_file but not in the genome_abundances file are ignored and will not be present in the simulated data. See [CLI arguments](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/CLI-arguments), see 
  [example/abundance.tsv](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/blob/main/example/abundances.tsv).
- - **folders for genomes, amplicons and indices**: intermediate files are stored in these directories. --autoremove cleans them after 
+ - **temp_folder*** A place to create subfolders for genomes, amplicons and indices: intermediate files are stored in these directories. --autoremove cleans them after 
  execution.
     - genomes: individual FASTA files of the genomes in the genome_file multi FASTA.
     - amplicons: individual FASTA files of all amplicons of the source genomes.
