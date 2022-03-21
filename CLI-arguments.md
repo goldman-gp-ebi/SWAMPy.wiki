@@ -31,7 +31,7 @@ Default is MSv3
 
 - **autoremove**: Delete temporary files under genomes folder, amplicon folder and indices folder after simulation is completed.
 
-- **amplicon_distribution**: Can be one of 'custom', 'dirichlet_1' (the default), or 'dirichlet_2'. Only use dirichlet_1 at present. 
+- **amplicon_distribution**: Can be one of 'custom', 'dirichlet_1' (the default), or 'dirichlet_2'. 
 
 - **amplicon_pseudocounts**: Scaling factor for the above vector - higher corresponds to higher 'quality', lower will have more variation in amplicon distributions between different uns. A reasonable value for this seems to be 10000 (the default). 
 
