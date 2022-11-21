@@ -51,9 +51,9 @@ Default is MSv3
 
 - **max_insertion_length**: Maximum length of a high-frequency insertion. Default is 14 .
 
-- **subs_VAF_alpha**: Comma-separated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of unique high-frequency substitution errors. (The first value of the sample is for the alternative alelle). Default is 0.36,0.27. 
+- **subs_VAF_alpha**: Comma-separated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of unique high-frequency substitution errors. (The first value of the sample is for the alternative alelle). Default is 0.29,1.89. 
 
-- **del_VAF_alpha**: Comma-separated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of unique high-frequency deletion errors. (The first value of the sample is for the alternative alelle). Default is 0.59,0.42. 
+- **del_VAF_alpha**: Comma-separated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of unique high-frequency deletion errors. (The first value of the sample is for the alternative alelle). Default is 0.59,0.41. 
 
 - **ins_VAF_alpha**: Comma-separated alpha1 and alpha2 values for the Dirichlet distribution to sample allele frequencies of unique high-frequency insertion errors. (The first value of the sample is for the alternative alelle). Default is 0.33,0.45. 
 
