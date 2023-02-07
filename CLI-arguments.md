@@ -33,7 +33,7 @@ Default is MSv3
 
 - **amplicon_distribution**: Can be one of 'custom', 'dirichlet_1' (the default), or 'dirichlet_2'. 
 
-- **amplicon_pseudocounts**: Scaling factor for the above vector - higher corresponds to higher 'quality', lower will have more variation in amplicon distributions between different uns. A reasonable value for this seems to be 10000 (the default). 
+- **amplicon_pseudocounts**: Scaling factor for the above vector - higher corresponds to higher 'quality', lower will have more variation in amplicon distributions between different uns. A reasonable value for this seems to be 200 (the default). 
 
 - **no_pcr_error**: Skip high-frequency PCR error introduction. Output will contain only sequencing errors.
 
