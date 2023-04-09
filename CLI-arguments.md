@@ -7,7 +7,7 @@ FOLDERS!
 - **genome_abundances**: A tab delimited file with one line per genome to be sampled from; each line has the format:
 genome_id   relative_genome_abundance
 
-- **primer_set**: Can be one of a1 (ARTIC version 1 or ARTIC version 3 without alts), a4 (ARTIC version 4) or n2 (Nimagen version 2).
+- **primer_set**: Can be one of a1 (ARTIC version 1 or ARTIC version 3 without alts), a4 (ARTIC version 4), a5 (ARTIC version 5.3) or n2 (Nimagen version 2).
 
 - **output_filename_prefix**: Name for the output files, which would produce e.g. my_file_1.fastq, my_file_2.fastq, my_file.log,
 , my_file_PCR_errors.vcf and my_file_amplicon_abundances_summary.tsv for the prefix "my_file".
