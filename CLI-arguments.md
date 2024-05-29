@@ -7,7 +7,13 @@ FOLDERS!
 - **genome_abundances**: A tab delimited file with one line per genome to be sampled from; each line has the format:
 genome_id   relative_genome_abundance
 
-- **primer_set**: Can be one of a1 (ARTIC version 1 or ARTIC version 3 without alts), a4 (ARTIC version 4), a5 (ARTIC version 5.3) or n2 (Nimagen version 2).
+- **primer_set**: Can be one of a1 (ARTIC version 1 or ARTIC version 3 without alts), a4 (ARTIC version 4), a5 (ARTIC version 5.3), n2 (Nimagen version 2) or c (custom). This sets defaults for the parameters, --primers_file, --primer_bed, and --amplicon_distribution_file, which are overwritten if separately provided. Custom privides no defaults, so each of --primers_file, --primer_bed, and --amplicon_distribution_file must be provided separately). Default is a1.
+
+- **primers_file**: Fastq file with formatted names of primers - see primer_sets folder for examples. Only needed if using --primer_set=custom. 
+
+- **primer_bed**: bed formatted file of primers to use, see primer_sets folder for examples. Only needed if using --primer_bed=custom.
+
+- **amplicon_distribution_file**: Tsv file of a prior for amplicon proportions, see primer_sets folder for examples. Only needed if using --primer_bed=custom.
 
 - **output_filename_prefix**: Name for the output files, which would produce e.g. my_file_1.fastq, my_file_2.fastq, my_file.log,
 , my_file_PCR_errors.vcf and my_file_amplicon_abundances_summary.tsv for the prefix "my_file".
