@@ -16,9 +16,9 @@
     - amplicons: individual FASTA files of all amplicons of the source genomes.
     - indices: bowtie2 index files of the genomes.
 
-**User-chosen input files. Primer set-specific files. Already provided within SWAMPy**
+**User-chosen input files. Primer set-specific files. Already provided within SWAMPy, alternatively custom files can be provided by the user**
 
-The corresponding set of input files are automatically defined with respect to the **--primer_set** choice of the user.
+The corresponding set of input files are automatically defined with respect to the **--primer_set** choice of the user, alternatively custom files can be provided by the user.
 
 - **primers FASTQ**: a FASTQ file containing all the primers used. See e.g. [primer_sets/artic_v4_primers.fastq](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/blob/main/primer_sets/artic_v4_primers.fastq). The format of each read:
 
