@@ -43,6 +43,8 @@ Default is MSv3
 
 - **no_pcr_error**: Skip high-frequency PCR error introduction. Output will contain only sequencing errors.
 
+- **ndisallowed_positions**: A comma separated list of 0-based genome coordinates (relative to the reference Wuhan-Hu-1 genome) where substitutions and deletions are not allowed.
+
 - **unique_insertion_rate**: Genome-wide unique high-frequency unique insertion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.00002. 
 
 - **unique_deletion_rate**: Genome-wide unique high-frequency unique deletion error rate. See [methods](https://github.com/goldman-gp-ebi/sars-cov-2-metagenomic-simulator/wiki/SWAMPy-method#4-high-frequency-error-introduction) for information about error types. Default is 0.000115. 
