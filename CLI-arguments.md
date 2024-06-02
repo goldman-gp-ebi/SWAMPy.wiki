@@ -15,6 +15,12 @@ genome_id   relative_genome_abundance
 
 - **amplicon_distribution_file**: Tsv file of a prior for amplicon proportions, see primer_sets folder for examples. Only needed if using --primer_bed=custom.
 
+- **fragment_amplicons**: Cut amplicons randomly into fragments when running ART for sequencing errors. 
+
+- **fragment_len_mean**: Mean fragment length if using --fragment_amplicons.
+
+- **fragment_len_sd**: Standard deviation of fragment lengths if using --fragment_amplicons.
+
 - **output_filename_prefix**: Name for the output files, which would produce e.g. my_file_1.fastq, my_file_2.fastq, my_file.log,
 , my_file_PCR_errors.vcf and my_file_amplicon_abundances_summary.tsv for the prefix "my_file".
 
